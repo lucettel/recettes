@@ -33,7 +33,7 @@ jobs:
           key: recettes-images-${{ github.sha }}
           restore-keys: recettes-images-
       - name: Build recipe website
-        run: recettes build recipes --destination site --title "Mes Recettes" --lang fr --recipes-folder "" --base-url https://recettes.leplat.re/
+        run: recettes build recipes --destination site --title "Les Recettes de Mamie Lucette" --lang fr --recipes-folder "recettes/" --base-url https://lucette.leplat.re/
       - name: Compute picture cache key
         id: cache-key
         run: echo "key=recettes-images-${{ hashFiles('.recettes-cache/**') }}" >> "$GITHUB_OUTPUT"
