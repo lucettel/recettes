@@ -16,11 +16,11 @@ lang: fr
 
 ## Étape 1
 
-*Éplucher* {{ 1kg de pommes de terre à chair jaune }} et les *couper* en rondelles de 3 à 4mm.
+*Éplucher* {{ 1kg de pommes de terre }} à chair jaune et les *couper* en rondelles de 3 à 4mm.
 
 ## Étape 2
 
-*Faire bouillir* {{ 3dl de lait }}, puis le laisser tiédir. *Allumer* le four à **160ºC**.
+Faire *bouillir* {{ 3dl de lait }}, puis le laisser tiédir. Allumer le four à **160ºC**.
 
 ## Étape 3
 
